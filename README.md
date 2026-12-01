@@ -16,7 +16,7 @@ Plain static site, no build step. Edit and push.
 ## Adding a gallery photo
 
 1. Save two WebP files into `assets/img/gallery/`: roughly 900px tall (`my-dress.webp`) and 640px tall (`my-dress-sm.webp`).
-2. Copy one of the `<li>` lines inside `<ul class="gallery">` in `index.html` and update the file names, caption, alt text and `data-cat` (`traditional`, `occasion` or `branded`).
+2. Copy one of the `<li>` lines inside `<ul class="gallery">` in `index.html` and update the file names, caption, alt text and `data-cat` (`traditional` or `occasion`).
 
 ## Contact details
 
